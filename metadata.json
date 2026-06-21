@@ -1,0 +1,6 @@
+{
+  "name": "Music Theory Visualizer",
+  "description": "An interactive music theory sandbox with scale/chord visualizations on piano rolls, guitar fretboards, and the Circle of Fifths. Built-in Web Audio synthesis, interactive tutor chatbot, and artistic artwork generators powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
